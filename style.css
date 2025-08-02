@@ -1,0 +1,8 @@
+body{
+    background-color: #9eddfa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Itim", cursive;
+    
+}
